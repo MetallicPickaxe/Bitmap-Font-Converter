@@ -1,8 +1,12 @@
 # Bitmap Font Converter
 
-English · [简体中文](README.zh-CN.md)
+English · [繁體中文](README.zh-Hant.md)
 
 Inspect & patch **Paradox / Hearts of Iron IV bitmap-font atlases**. Pure Python (Pillow + fontTools), no GUI. Ships as a single module, `fontbaker.py`.
+
+![Before: a country name whose glyph the map font never baked shows as tofu. After: the missing glyph is rendered from the source font and baked into the atlas.](docs/before-after.png)
+
+![104 missing glyphs rendered from Noto Sans SC and packed into one new atlas page.](docs/patched-glyphs.png)
 
 Paradox games render text from *pre-baked bitmap atlases*: a BMFont `.fnt` descriptor plus one or more `.dds` texture pages, registered in an `interface/*.gfx` file. A glyph that was never baked in shows as tofu and cannot be generated at run time. When a translation introduces a character a given font is missing, that character breaks — in that font's UI surface only.
 

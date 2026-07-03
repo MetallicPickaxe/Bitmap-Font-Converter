@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fontbaker"
+version = "0.1.0"
+description = "Inspect & patch Paradox / Hearts of Iron IV bitmap-font atlases"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Metallic Pickaxe" }]
+keywords = ["hoi4", "paradox", "bmfont", "bitmap-font", "localization", "cjk", "dds", "modding"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+    "Topic :: Text Processing :: Fonts",
+]
+dependencies = ["Pillow>=9.0", "fonttools>=4.0"]
+
+[project.scripts]
+fontbaker = "fontbaker:main"
+
+[tool.setuptools]
+py-modules = ["fontbaker"]
